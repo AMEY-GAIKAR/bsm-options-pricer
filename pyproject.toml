@@ -1,0 +1,23 @@
+[project]
+name = "bsm-option-pricer"
+version = "0.1.0"
+description = "Simple Black Scholes Model for pricing options"
+authors = [
+    {name = "Amey", email = "ameygaikar28@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "scipy (>=1.16.3,<2.0.0)",
+    "numpy (>=2.3.5,<3.0.0)",
+]
+
+[tool.poetry]
+packages = [{include = "bsm_option_pricer", from = "src"}]
+
+[tool.poetry.scripts]
+bsm_option_pricer = "bsm_option_pricer.main:main"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
